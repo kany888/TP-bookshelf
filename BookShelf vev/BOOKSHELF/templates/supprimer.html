@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Confirmer la suppression</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; max-width: 600px; margin: 0 auto; }
+        .book-details { background: #f9f9f9; padding: 15px; border-radius: 5px; margin: 20px 0; }
+        .actions { margin-top: 20px; }
+        .btn { padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; text-decoration: none; display: inline-block; margin-right: 10px; }
+        .btn-danger { background: #dc3545; color: white; }
+        .btn-secondary { background: #6c757d; color: white; }
+    </style>
+</head>
+<body>
+    <h2>Confirmer la suppression du livre</h2>
+
+    <div class="book-details">
+        <h3>{{ book.title }}</h3>
+        <p><strong>Auteur :</strong> {{ book.author }}</p>
+    </div>
+
+
+    <div class="actions">
+        <form method="POST" style="display: inline;">
+            <button type="submit" class="btn btn-danger">Oui, supprimer</button>
+        </form>
+        <a href="{{ url_for('books_list') }}" class="btn btn-secondary">Annuler</a>
+    </div>
+
+    <p><a href="{{ url_for('books_list') }}">Retour à la liste des livres</a></p>
+</body>
+</html>

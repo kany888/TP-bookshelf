@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Éditer un livre</title>
+</head>
+<body>
+
+    <h2>Éditer un livre</h2> 
+    <form method="POST">
+        <div>
+            <label>Titre :</label>
+            <input type="text" name="title"  required>
+        </div>
+        <div>
+            <label>Auteur :</label>
+            <input type="text" name="author" required>
+        </div>
+
+        <button type="submit">Enregistrer les modifications</button>
+        <a href="{{ url_for('books_list') }}">Annuler</a>
+    </form>
+
+</body>
+</html>
